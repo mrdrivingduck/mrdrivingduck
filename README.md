@@ -28,21 +28,21 @@ This is **Mr Dk. (mrdrivingduck)**. I love ducks. 🦆
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-C                        14 hrs 29 mins      ████████████████░░░░░░░░░   64.43 % 
-Markdown                 1 hr 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.23 % 
-Python                   1 hr 31 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
-sh                       1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
-C++                      56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+C                        14 hrs 23 mins      ████████████████░░░░░░░░░   62.19 % 
+Markdown                 2 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
+YAML                     1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
+Perl                     1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
+sh                       58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
 
 🔥 Editors: 
-VS Code                  14 hrs 59 mins      █████████████████░░░░░░░░   66.62 % 
-Antigravity Desktop      5 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   26.29 % 
-Zsh                      1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
-Codex Vscode             32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.38 % 
+VS Code                  14 hrs 52 mins      ████████████████░░░░░░░░░   64.23 % 
+Antigravity Desktop      6 hrs 30 mins       ███████░░░░░░░░░░░░░░░░░░   28.09 % 
+Zsh                      1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
+Codex Vscode             46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.32 % 
 
 💻 Operating System: 
-Linux                    19 hrs 58 mins      ██████████████████████░░░   88.78 % 
-Mac                      2 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
+Linux                    20 hrs 37 mins      ██████████████████████░░░   89.10 % 
+Mac                      2 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.90 % 
 ```
 
 
